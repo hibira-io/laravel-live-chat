@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The widget loads from `https://api.hibira.io/live-chat` by default (the
+  `host` setting, `HIBIRA_LIVECHAT_HOST`). The old `https://chat.hibira.io`
+  keeps working; sites that allow it in a CSP should add
+  `https://api.hibira.io`.
+
 ## 0.1.0
 
 - `<x-hibira-live-chat />` and `@hibiraLiveChat` print the Live Chat widget.

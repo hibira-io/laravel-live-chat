@@ -2,7 +2,7 @@
 
 [![ci](https://github.com/hibira-io/laravel-live-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/hibira-io/laravel-live-chat/actions/workflows/ci.yml)
 
-Puts the [Hibira Live Chat](https://chat.hibira.io/?utm_source=github&utm_medium=readme&utm_campaign=laravel-live-chat)
+Puts the [Hibira Live Chat](https://hibira.io/live-chat?utm_source=github&utm_medium=readme&utm_campaign=laravel-live-chat)
 bubble on your Laravel site: AI answers from your help articles, translation
 both ways, and one inbox for your team. Your signed-in users show up in the
 inbox under their own name, verified on your server, so nobody can chat as
@@ -145,7 +145,7 @@ overrides the config for one page. Publish the config with
 | `except` | | admin, filament, nova, horizon, telescope, pulse paths (middleware only) |
 
 With a CSP, the script tags get Laravel's `Vite::cspNonce()`, or pass
-`nonce="..."`. Allow `https://chat.hibira.io` in `script-src`,
+`nonce="..."`. Allow `https://api.hibira.io` in `script-src`,
 `connect-src`, `img-src` and `frame-src`, and `wss://*.hibira.io` in
 `connect-src`.
 

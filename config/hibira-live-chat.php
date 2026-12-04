@@ -43,7 +43,8 @@ return [
         'pulse', 'pulse/*',
     ],
 
-    // Where Live Chat runs.
-    'host' => env('HIBIRA_LIVECHAT_HOST', 'https://chat.hibira.io'),
+    // Where Live Chat's widget is served (https://chat.hibira.io, its old
+    // address, keeps working).
+    'host' => env('HIBIRA_LIVECHAT_HOST', 'https://api.hibira.io/live-chat'),
 
 ];
