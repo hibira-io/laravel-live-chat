@@ -24,7 +24,7 @@ class MiddlewareTest extends TestCase
     {
         $html = $this->get('/')->assertOk()->getContent();
 
-        $this->assertMatchesRegularExpression('#<h1>Shop</h1><script src="https://chat\.hibira\.io/w/v1\.js" data-workspace="ws_test123"[^>]*></script>\n<script data-navigate-once>.*</script>\n</body></html>#s', $html);
+        $this->assertMatchesRegularExpression('#<h1>Shop</h1><script src="https://api\.hibira\.io/live-chat/w/v1\.js" data-workspace="ws_test123"[^>]*></script>\n<script data-navigate-once>.*</script>\n</body></html>#s', $html);
         $this->assertSame(1, substr_count($html, '/w/v1.js'));
     }
 
