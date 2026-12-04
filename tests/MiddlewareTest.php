@@ -13,7 +13,7 @@ class MiddlewareTest extends TestCase
             Route::get('/', fn () => $page);
             Route::get('/admin/orders', fn () => $page);
             Route::get('/api/orders', fn () => ['ok' => true]);
-            Route::get('/already', fn () => '<html><body><x></x><script src="https://chat.hibira.io/w/v1.js" data-workspace="ws_test123"></script></body></html>');
+            Route::get('/already', fn () => '<html><body><x></x><script src="https://api.hibira.io/live-chat/w/v1.js" data-workspace="ws_test123"></script></body></html>');
             Route::get('/away', fn () => redirect('/'));
             Route::get('/missing', fn () => abort(404));
             Route::post('/form', fn () => $page);

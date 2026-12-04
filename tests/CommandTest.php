@@ -22,7 +22,7 @@ class CommandTest extends TestCase
 
     public function test_writes_env_and_checks_the_site(): void
     {
-        Http::fake(['chat.hibira.io/widget/v1/config*' => Http::response(['title' => 'Shop'])]);
+        Http::fake(['api.hibira.io/live-chat/widget/v1/config*' => Http::response(['title' => 'Shop'])]);
 
         $this->artisan('hibira:live-chat', ['--workspace' => 'ws_abc'])
             ->expectsOutputToContain('<x-hibira-live-chat />')

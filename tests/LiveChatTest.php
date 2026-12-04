@@ -21,7 +21,7 @@ class LiveChatTest extends TestCase
     {
         $html = Blade::render('<x-hibira-live-chat />');
 
-        $this->assertStringContainsString('<script src="https://chat.hibira.io/w/v1.js" data-workspace="ws_test123" data-navigate-once async></script>', $html);
+        $this->assertStringContainsString('<script src="https://api.hibira.io/live-chat/w/v1.js" data-workspace="ws_test123" data-navigate-once async></script>', $html);
         $this->assertStringContainsString('hibira-livechat:ready', $html, 'the opener for your own buttons');
         $this->assertStringNotContainsString('data-user-', $html);
         $this->assertStringNotContainsString('data-lang', $html, 'browser language by default');

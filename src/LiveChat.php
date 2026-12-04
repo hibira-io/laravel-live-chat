@@ -12,7 +12,7 @@ use Illuminate\Support\HtmlString;
 
 /**
  * Builds the Live Chat widget's script tag. Nothing here talks to Hibira:
- * the chat itself runs on chat.hibira.io; this only names the workspace and,
+ * the chat itself runs on api.hibira.io/live-chat; this only names the workspace and,
  * for a signed-in user, signs their ID with the identity secret.
  */
 class LiveChat
@@ -61,7 +61,7 @@ class LiveChat
 
     public function host(): string
     {
-        return rtrim((string) $this->config('host', 'https://chat.hibira.io'), '/');
+        return rtrim((string) $this->config('host', 'https://api.hibira.io/live-chat'), '/');
     }
 
     public function scriptUrl(): string
